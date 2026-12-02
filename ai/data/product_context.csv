@@ -1,0 +1,21 @@
+product_name,context,status,reason
+Xotdog,Ovqatlanish uchun,Kerak,Oziq-ovqat mahsuloti
+Gamburger,Ovqatlanish uchun,Kerak,Oziq-ovqat mahsuloti
+Somsa,Ovqatlanish uchun,Kerak,Oziq-ovqat mahsuloti
+Kompyuter,Ta'lim va dasturlash uchun,Kerak,O'qish va ishlash vositasi
+Kompyuter,Ish uchun,Kerak,Ish faoliyati uchun vosita
+Kompyuter,O'yin va ko'ngilochar maqsadda,Unchalik zarur emas,Asosiy ehtiyoj bo'lmagan foydalanish
+Noutbuk,Ta'lim uchun,Kerak,O'qish vositasi
+Telefon,Aloqa uchun,Kerak,Kundalik aloqa vositasi
+Kitob,Ta'lim olish uchun,Kerak,Bilim olish vositasi
+O'yin skinlari,O'yin bezagi uchun,Kerak emas,Ixtiyoriy raqamli xarajat
+Paypoq,Kundalik kiyim va oyoqni himoya qilish,Kerak,Kundalik foydalanish uchun kiyim
+Paypoq,Eski paypoqni almashtirish,Kerak,Ehtiyojga qarab xarid qilinadi
+Pivo,Spirtli ichimlik,Kerak emas,Sog'liq uchun zararli bo'lishi mumkin
+Vino,Spirtli ichimlik,Kerak emas,Sog'liq uchun zararli bo'lishi mumkin
+Kompyuter,Ta'lim va dasturlash,Kerak,O'qish va ishlash uchun vosita
+Xotdog,Ovqatlanish uchun,Kerak,Oziq-ovqat mahsuloti
+Aroq,Spirtli ichimlik,Kerak emas,Sog'liq uchun zararli bo'lishi mumkin
+Go'zallik saloni,Shaxsiy parvarish va go'zallik xizmati,Unchalik zarur emas,Shaxsiy ehtiyoj va vaziyatga bog'liq
+Kino,Ko'ngilochar tadbir,Unchalik zarur emas,Hordiq chiqarish va ko'ngilochar faoliyat
+Kino chiptasi,Ko'ngilochar tadbir,Unchalik zarur emas,Ixtiyoriy hordiq xarajati
